@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Greek AdBlock Filter
-! Version: 2026112700
+! Version: 2026113000
 ! Expires: 2 days
 ! Homepage: https://github.com/kargig/greek-adblockplus-filter
 ! License: https://creativecommons.org/licenses/by-sa/4.0/
@@ -1220,6 +1220,8 @@ tovima.gr###Categheaderbanner728
 tovima.gr###Homeheaderbanner728
 tovima.gr##.textlink
 tovima.gr##.shopflix-row
+tovima.gr##.is-hidden-small.wrap-latest
+tovima.gr##.whsk_parent__div
 trikalaola.gr##.tdc-row-content-vert-center
 trikalaola.gr###tdi_32
 trikalaola.gr###tdi_14
